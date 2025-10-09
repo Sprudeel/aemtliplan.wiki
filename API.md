@@ -173,6 +173,20 @@
 
 ---
 
+## POST /api/jobs/rotationorder
+
+**Purpose**: Takes all jobs and updates their rotation order. It also verifies that the ring stays consistent.
+
+**Body**:
+```json
+{ "id": 1, "pointer": 2 }
+...
+```
+
+**Returns**: { ok: true, count: "length of jobs" }
+
+---
+
 ## POST /api/jobs/rotation-pointer
 
 **Purpose**: Set a job’s pointer within the rotation ring.  
